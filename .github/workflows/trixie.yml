@@ -52,8 +52,6 @@ on:
       - tools/trace-ffmpeg-syscalls.sh
       - tools/ffmpeg-address-space.sh
       - .github/workflows/trixie.yml
-  schedule:
-    - cron: "11 4 * * *"
   workflow_dispatch:
 
 permissions:
