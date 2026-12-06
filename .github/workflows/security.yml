@@ -14,8 +14,6 @@ on:
   push:
     branches: [main]
   pull_request:
-  schedule:
-    - cron: "37 4 * * 1"
   workflow_dispatch:
 
 # Each job asks for what it needs; only CodeQL's upload writes anything.
